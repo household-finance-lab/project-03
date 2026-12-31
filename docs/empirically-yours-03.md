@@ -1,5 +1,5 @@
 # Cash in Hand, Debt on the Card
-### Why people with savings say they'd keep more cash instead of paying down debt
+### People with savings say they'd keep more cash instead of paying down debt
 
 *Household Finance Lab · Lena Gan & Sara Kay · October 2026*
 
@@ -37,7 +37,7 @@ We used the 2025 survey, released in October 2026. It's the most detailed pictur
 
 We focused on the 1,568 families carrying a credit card balance after their last payment.
 
-We split them into two groups. Families with more than a month of income sitting in checking and savings. And families without that cushion.
+We split them into two groups. Families with more than a month of income in cash: checking, savings, money market, and call accounts. And families without that cushion.
 
 Before running anything, we checked our numbers against the Fed's. Across all families, the answer averaged 22% spend, 47% save, 30% pay down debt. Ours matched.
 
@@ -51,7 +51,7 @@ Families with a cushion said just over a third.
 
 After accounting for income, wealth, the size of the card balance, other debts, age, education, and family situation, the gap was still **12.5 percentage points.**
 
-Where would the money go instead? Into savings.
+Where would the money go instead? Into savings. When we modeled spending, saving, and debt together, the shift was from debt toward saving.
 
 People with cash said they'd add to the cash.
 
@@ -61,7 +61,7 @@ We changed what counts as "a cushion," from half a month of income to three mont
 
 We dropped families who usually pay their card in full.
 
-We dropped people on 0% promotional rates. We used different statistical models.
+We dropped families whose card rate was 0%. We used different statistical models.
 
 The gap held every time, somewhere between 9 and 13 points.
 
@@ -91,7 +91,7 @@ Choosing not to chase the next pattern is part of the result too.
 
 And my client held investments, while the survey measures cash. The data tell a related story, not the same one.
 
-One more honest note. A recent study at an Australian bank found that simply *telling* people what co-holding costs them changed little. My client changed their mind. Maybe a conversation with someone you trust works differently from a disclosure.
+One more honest note. A recent study at an Australian bank (Batista and colleagues, 2026) found that simply *telling* people what co-holding costs them changed little. My client changed their mind. Maybe a conversation with someone you trust works differently from a disclosure.
 
 That's a question, not a finding.
 
@@ -115,4 +115,4 @@ The data construction, validation checks, Stata models, Python predictions, robu
 
 ---
 
-*Observational, cross-sectional survey data. Not peer reviewed. The hypotheses and analysis plan were fixed before results were seen. Across checks, the estimated gap ranged from about 9 to 13 percentage points (main estimate 12.5; 95% CI 8.9 to 16.0). Based on 1,568 families carrying a credit card balance in the 2025 Survey of Consumer Finances. Full methods, code, and results are in the repository.*
+*Observational, cross-sectional survey data. Not peer reviewed. The hypotheses and analysis plan were fixed before results were seen. Across checks, the estimated gap ranged from about 9 to 13 percentage points (main estimate 12.5; 95% CI 8.9 to 16.0). Based on 1,568 families carrying a credit card balance in the 2025 Survey of Consumer Finances (1,566 to 1,572 across the survey's five versions of the data). Full methods, code, and results are in the repository.*

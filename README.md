@@ -20,9 +20,9 @@ Among U.S. families carrying a credit card balance, those who already held more 
 
 ## What this study supports
 
-- **H1, supported:** card borrowers who co-hold cash (liquid assets above one month of normal income) *say they would* allocate a smaller share of a windfall to paying down debt. The gap holds in all nine robustness checks, including different cash thresholds, a linear model, all three shares modeled together, and dropping families who usually pay in full.
+- **H1, supported:** card borrowers who co-hold cash (liquid assets above one month of normal income) *say they would* allocate a smaller share of a windfall to paying down debt. The gap holds in all nine robustness checks, including different cash thresholds, a linear model, all three shares modeled together, dropping families who usually pay in full, and dropping families with a 0% card rate.
 - **H2, did not resolve:** the analysis did not resolve whether the card's interest rate is associated with the share families would put toward debt (95% CI: −0.22 to +0.19 points per percentage point of rate).
-- **Prediction:** co-holder status improved out-of-sample prediction beyond income, age, and card balance, in every model and every imputation, but overall prediction is weak (best R² ≈ 0.11). Co-holding shifts the *average* answer. It adds some predictive information, but individual predictions remain imprecise.
+- **Prediction:** co-holder status improved out-of-sample prediction beyond income, age, and card balance, in every model and in all five implicates, but overall prediction is weak (best R² ≈ 0.11). Co-holding shifts the *average* answer. It adds some predictive information, but individual predictions remain imprecise.
 
 ## What changed along the way
 

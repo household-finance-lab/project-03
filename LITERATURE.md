@@ -62,7 +62,7 @@ Leaves open: the *debt* share, card borrowers, and co-holding.
 
 Consumer Financial Protection Bureau (2020). Experiment suggests people pay down debt but keep savings cushion. CFPB blog. (Not peer reviewed.)
 
-Batista, R., et al. Disclosing the costs of co-holding liquid assets and high-interest debt has limited impact on behavior. Working paper. (Journal status not confirmed.)
+Batista, R. M., Mao, E., Sussman, A. B., Mahoney, N., & Min, J. (2026). Disclosing the costs of co-holding liquid assets and high-interest debt has limited impact on behavior. *PNAS Nexus, 5*(8), pgag256. https://doi.org/10.1093/pnasnexus/pgag256
 
 In an online experiment, people deciding for a fictional borrower put more than half of his savings toward his card debt, while keeping a cushion. At an Australian bank, telling real co-holders what co-holding costs them changed their behavior little.
 

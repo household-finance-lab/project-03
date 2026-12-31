@@ -65,7 +65,7 @@ We dropped people on 0% promotional rates. We used different statistical models.
 
 The gap held every time, somewhere between 9 and 13 points.
 
-## One pattern that didn't hold up
+## One pattern we couldn't settle
 
 Sara's prediction model pointed to something interesting: maybe higher-income families with savings answered differently.
 
@@ -73,7 +73,7 @@ It was tempting. It was also an idea that came from looking at the results, whic
 
 So we checked it once, and said so.
 
-The gap barely changed across income levels. The pattern didn't hold up, and it didn't improve the predictions.
+We couldn't tell either way. The gap looked similar across income levels, but the estimate was too unstable to say whether income matters. Adding the pattern to the model didn't improve its predictions.
 
 So we stopped looking.
 
